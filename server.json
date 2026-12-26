@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.ofnis/android",
+  "title": "Ofnis Android devices",
+  "description": "Clean Android devices for AI agents: install APKs, take screenshots, read the screen, tap and type.",
+  "version": "0.1.0",
+  "websiteUrl": "https://ofnis.com/agents/",
+  "icons": [
+    {
+      "src": "https://ofnis.com/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.ofnis.com/v1",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer followed by an Ofnis API key (devices scope), from https://app.ofnis.com/keys",
+          "isRequired": true,
+          "isSecret": true,
+          "placeholder": "Bearer ofn_live_..."
+        }
+      ]
+    }
+  ]
+}
