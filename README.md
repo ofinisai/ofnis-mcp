@@ -45,7 +45,8 @@ Clients that only support OAuth sign-in (such as custom connectors in the Claude
 
 | Tool | What it does |
 | --- | --- |
-| `lease_device` | Lease a clean Android device for 5 to 120 minutes (default 30). Returns a `leaseId`. |
+| `lease_device` | Lease a clean Android device for 5 to 120 minutes (default 30), optionally of an Android version (`android`: "11" or "14"). Returns a `leaseId`. |
+| `list_versions` | The Android versions on offer and how many devices of each are free. |
 | `list_devices` | The devices you hold, with lease IDs and end times. |
 | `release_device` | Release a device; it is wiped. |
 | `screenshot` | PNG of the screen. |
@@ -62,7 +63,7 @@ Device tools take an optional `leaseId`; leave it out when you hold exactly one 
 
 ## Devices and pricing
 
-- Open-source Android (AOSP) without Google Play services: Android 11 today, with Android 14 to 17 being added. Screen 720 × 1280.
+- Open-source Android (AOSP) without Google Play services: Android 11 and Android 14 today, with newer versions being added. Screen 720 × 1280. Apps need x86 or x86_64 native code, or none.
 - Hosted in London, UK. Devices cannot reach each other or private networks.
 - New accounts building AI agents get 50 free device-minutes (30 days, up to 2 devices, no card). After that £0.015 per device-minute or £39 per concurrent device a month, excluding VAT.
 
